@@ -1,0 +1,30 @@
+2026-02-14,Kirmizi Gul Buketi,4,950
+2026-02-14,Beyaz Papatya,10,220
+2026-03-08,Pembe Lale,6,350
+2026-03-08,Orkide Saksisi,2,1450
+2026-03-12,Ay Cicegi,5,280
+2026-03-15,Kirmizi Gul Buketi,3,950
+2026-04-02,Lilyum,4,600
+2026-04-05,Beyaz Papatya,8,220
+2026-04-10,Orkide Saksisi,1,1450
+2026-04-14,Pembe Lale,12,350
+2026-04-18,Kaktus Mini,15,180
+2026-04-22,Ay Cicegi,7,280
+2026-05-01,Lilyum,3,600
+2026-05-04,Kirmizi Gul Buketi,5,950
+2026-05-08,Annelik Buketi,6,1100
+2026-05-10,Beyaz Papatya,9,220
+2026-05-12,Kaktus Mini,10,180
+2026-05-16,Orkide Saksisi,3,1450
+2026-05-20,Pembe Lale,5,350
+2026-05-25,Ay Cicegi,4,280
+2026-06-01,Lilyum,6,600
+2026-06-07,Annelik Buketi,2,1100
+2026-06-12,Kirmizi Gul Buketi,2,950
+2026-06-18,Beyaz Papatya,11,220
+2026-06-24,Kaktus Mini,8,180
+2026-07-03,Orkide Saksisi,1,1450
+2026-07-11,Pembe Lale,7,350
+2026-07-19,Ay Cicegi,9,280
+2026-07-27,Lilyum,2,600
+2026-08-05,Annelik Buketi,4,1100
