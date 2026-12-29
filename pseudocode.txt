@@ -1,0 +1,22 @@
+1. BAŞLA
+2. AYKIRI_CARPAN = 2.5, RAPOR_DOSYASI = "cicek_raporu.txt" tanımla
+3. cicek_verisi_oku("satislar.txt") çağır:
+   3.1 Dosyayı satır satır oku; boş satırları atla
+   3.2 Her satırı "," ile 4 parçaya böl (tarih, cicek, adet, fiyat)
+   3.3 Eksik alan, boş metin, sayısal olmayan değer veya <=0 ise hatali_satirlar listesine ekle ve atla
+   3.4 Geçerli kayıtları sözlük/liste yapısında kayitlar listesine ekle
+4. Eğer kayitlar boşsa "Kayıt yok" yazdır ve BİTİR
+5. cicek_analizi_hesapla(kayitlar, AYKIRI_CARPAN) çağır:
+   5.1 Toplam ciro, en yüksek ve en düşük satışı bul
+   5.2 Çiçek adına göre toplam adet ve ciroyu biriktir
+   5.3 Ortalama satış ve esik = ortalama * AYKIRI_CARPAN hesapla
+   5.4 tutar > esik olan kayıtları aykiri_satislar listesine ekle
+   5.5 sort() kullanmadan ciroya göre azalan sıralama yap
+6. DÖNGÜ (Çıkış seçilene kadar):
+   6.1 Menü göster (1: Rapor & Kaydet, 2: Tek çiçek raporu, 3: Dosyayı oku, 4: Çıkış)
+   6.2 gecerli_secim_al(1, 4) ile while doğrulaması yap
+   6.3 Seçim 1 ise cicek_raporu_olustur() + (*) grafik + rapor_dosyasina_kaydet()
+   6.4 Seçim 2 ise tek_cicek_raporu_goster() ile kullanıcıdan çiçek adı al ve özetle
+   6.5 Seçim 3 ise cicek_raporu.txt dosyasını oku ve yazdır
+   6.6 Seçim 4 ise döngüden çık
+7. BİTİR
