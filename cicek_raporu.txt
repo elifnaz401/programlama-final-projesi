@@ -1,0 +1,21 @@
+=== ÇİÇEKÇİ SATIŞ ANALİZ RAPORU (2026) ===
+Geçerli Satış Kaydı  : 30
+Atlanan Hatalı Satır : 0
+Toplam Çiçek Cirosu  : 77450.00 TL
+Ortalama Satış Tutarı : 2581.67 TL
+En Yüksek Satış      : Annelik Buketi (6600.00 TL)
+En Düşük Satış       : Ay Cicegi (1120.00 TL)
+En Çok Ciro Yapan    : Kirmizi Gul Buketi (13300.00 TL)
+
+--- Çiçek Bazlı Özet (Ciroya Göre Sıralı) ---
+Kirmizi Gul Buketi   | Adet: 14  | Ciro:  13300.00 TL | *************************
+Annelik Buketi       | Adet: 12  | Ciro:  13200.00 TL | ************************
+Pembe Lale           | Adet: 30  | Ciro:  10500.00 TL | *******************
+Orkide Saksisi       | Adet: 7   | Ciro:  10150.00 TL | *******************
+Lilyum               | Adet: 15  | Ciro:   9000.00 TL | ****************
+Beyaz Papatya        | Adet: 38  | Ciro:   8360.00 TL | ***************
+Ay Cicegi            | Adet: 25  | Ciro:   7000.00 TL | *************
+Kaktus Mini          | Adet: 33  | Ciro:   5940.00 TL | ***********
+
+--- Aykırı Yüksek Satışlar (Eşik: 6454.17 TL) ---
+2026-05-08 | Annelik Buketi | 6600.00 TL
